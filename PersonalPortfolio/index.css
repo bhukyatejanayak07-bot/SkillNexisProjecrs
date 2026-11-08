@@ -1,0 +1,36 @@
+body{
+    background-color: aquamarine;
+    /* display: flex; */
+    margin: 6%;
+}
+h1{
+    background-color: bisque;
+    border-radius: 20px;
+}
+img{
+    height: 150px;
+border-radius: 106px;
+border-image: fill;
+margin-top: 12px;
+border: solid white;
+box-shadow: 4px    0px    18px  white;
+margin: 0 auto;
+display: block;}
+
+h1{
+    text-align: center;
+}
+#projects{
+background-color: rgb(229, 255, 0);
+text-align: center;
+margin: 12px;
+border-radius: 60px;
+}
+#projects h3{
+    color: rgb(0, 54, 248);
+}
+#content{
+    margin: 0 auto;
+
+   flex-wrap: flex;
+}
