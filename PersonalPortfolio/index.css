@@ -21,16 +21,21 @@ h1{
     text-align: center;
 }
 #projects{
-background-color: rgb(229, 255, 0);
+background-color: solid rgb(42, 117, 92);
 text-align: center;
 margin: 12px;
-border-radius: 60px;
+border-radius: 35px;
+border: solid white;
+box-shadow: 2px   0px    8px   solid white;
+
 }
 #projects h3{
     color: rgb(0, 54, 248);
 }
 #content{
     margin: 0 auto;
-
    flex-wrap: flex;
+}
+contact{
+    border-color: aqua;
 }
